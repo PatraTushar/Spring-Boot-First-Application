@@ -5,7 +5,8 @@ public class Food {
     private String name;
     private int price;
 
-    // STEP 10.1: Constructor gets executed when AppConfig calls new Food().
+    // STEP 9: Food constructor executes when AppConfig
+    // calls new Food("Pizza", 250).
     public Food(String name, int price) {
 
         this.name = name;
@@ -14,12 +15,14 @@ public class Food {
         System.out.println("Food Object Created");
     }
 
-    // STEP 14: Returns the food name when OrderService calls getName().
+    // STEP 14: Returns the food name when OrderService
+    // calls getName().
     public String getName() {
         return name;
     }
 
-    // STEP 14: Returns the food price when OrderService calls getPrice().
+    // STEP 15: Returns the food price when OrderService
+    // calls getPrice().
     public int getPrice() {
         return price;
     }
